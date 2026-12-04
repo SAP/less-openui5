@@ -26,7 +26,7 @@
 		"unit": "mocha test/*.js test/lib/**",
 		"unit-debug": "mocha --inspect --inspect-brk test/*.js test/lib/**",
 		"coverage": "nyc npm run unit",
-		"test": "npm run lint && npm run coverage && npm run knip",
+		"test": "npm run lint && npm run unit && npm run knip",
 		"preversion": "npm test",
 		"version": "git-chglog --next-tag v$npm_package_version -o CHANGELOG.md 0.7.0.. && git add CHANGELOG.md",
 		"prepublishOnly": "git push --follow-tags",
